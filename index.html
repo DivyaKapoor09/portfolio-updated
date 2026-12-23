@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Divya Kapoor, software developer</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Manrope:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-button">Light / dark</button>
+  </nav>
+
+  <!-- Top banner -->
+  <header>
+    <p>Hi, I’m</p>
+    <h1>Divya Kapoor</h1>
+    <p id="typing"></p>
+    <a class="button" href="#projects">See my work</a>
+    <a class="button" href="#contact">Hire me</a>
+  </header>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p>I’m a final-year MCA student at JECRC University, Jaipur. I work with Java, Python, SQL and full-stack web tools, and I built InterviewAI, an AI-powered interview practice app. I’m looking for a software development role.</p>
+    <p><b>100+</b> LeetCode problems solved. <b>5</b> web projects built during my internship.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="chips" id="skill-tabs"></div>
+    <div class="chips" id="skill-list"></div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="chips" id="project-filters"></div>
+    <div class="grid" id="project-cards"></div>
+  </section>
+
+  <section id="journey">
+    <h2>My journey</h2>
+    <div class="grid">
+      <div class="card"><b>2025 to 2027</b><p>MCA, JECRC University, Jaipur. CGPA 7.60</p></div>
+      <div class="card"><b>May to June 2026</b><p>Web Developer Intern, SAM AI Technologies. Built responsive pages and connected them with REST APIs.</p></div>
+      <div class="card"><b>2022 to 2025</b><p>BCA, GLA University, Mathura. CGPA 7.25</p></div>
+    </div>
+
+    <h2>Certifications</h2>
+    <ul>
+      <li>Claude AI Development, Anthropic (2026)</li>
+      <li>MongoDB Developer, MongoDB University (2026)</li>
+      <li>Google Project Management, Coursera (2026)</li>
+      <li>HTML, CSS and JavaScript, SoloLearn (2025)</li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Let’s talk</h2>
+    <p id="email">divyakapoor3107@gmail.com</p>
+    <button id="copy-button">Copy email</button>
+    <a class="button" href="https://github.com/DivyaKapoor09" target="_blank" rel="noopener">GitHub</a>
+    <a class="button" href="https://linkedin.com/in/divya-kapoor-291953253" target="_blank" rel="noopener">LinkedIn</a>
+  </section>
+
+  <!-- Pop-up window for project demos -->
+  <dialog id="demo">
+    <div id="demo-screen"></div>
+    <button id="close-button">Close demo</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

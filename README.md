@@ -66,13 +66,16 @@ portfolio-updated/
 ## 📸 Screenshots
 
 ### Home Section
-![Portfolio Home](images/portfolio-home.png)
+![Portfolio Home]<img width="1828" height="723" alt="image" src="https://github.com/user-attachments/assets/6dbfafd3-9bae-4e38-a7b9-02645f45444f" />
+
 
 ### Skills Section
-![Portfolio Skills](images/portfolio-skills.png)
+![Portfolio Skills]<img width="1635" height="483" alt="image" src="https://github.com/user-attachments/assets/2a8f68c8-4138-4449-9936-a22eddaee998" />
+
 
 ### Projects Section
-![Portfolio Projects](images/portfolio-projects.png)
+![Portfolio Projects]<img width="1768" height="712" alt="image" src="https://github.com/user-attachments/assets/b5de87cb-3875-45c9-bdc4-8550980eeaae" />
+
 
 ## 📖 How the Project Works
 
